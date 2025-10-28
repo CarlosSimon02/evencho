@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+:root {
+  --header-height: 3.75rem; /* Default height for all screens */
+}
+
+html {
+  scroll-behavior: smooth;
+}
