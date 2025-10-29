@@ -95,6 +95,10 @@
   }
 }
 
+.rightSection {
+  padding-right: var(--mantine-spacing-md);
+}
+
 .timeDisplay {
   display: none;
 

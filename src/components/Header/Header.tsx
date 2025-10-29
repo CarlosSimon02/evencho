@@ -18,7 +18,7 @@ import { UnauthenticatedActions } from './UnauthenticatedActions';
 import { authenticatedNavItems, getFormattedTime, mockUser } from './utils';
 
 export const Header = () => {
-  const isAuthenticated = false;
+  const isAuthenticated = true;
   const { time, timezone }: FormattedTime = useMemo(getFormattedTime, []);
 
   return (
@@ -44,6 +44,7 @@ export const Header = () => {
             gap="sm"
             wrap="nowrap"
             justify="flex-end"
+            className={classes.rightSection}
           >
             <Text size="sm" className={classes.timeDisplay}>
               {time} {timezone}
