@@ -1,0 +1,17 @@
+.list {
+  display: flex;
+  flex-wrap: nowrap;
+  scrollbar-width: none;
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  gap: var(--mantine-spacing-md);
+}
+
+.list::before {
+  content: "";
+  border-color: transparent;
+}
+
+.list::-webkit-scrollbar {
+  display: none;
+}
