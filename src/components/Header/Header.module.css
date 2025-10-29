@@ -75,10 +75,6 @@
   }
 }
 
-.rightSection {
-  padding-right: var(--mantine-spacing-md);
-}
-
 .navIcon {
   display: block;
 
