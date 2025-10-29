@@ -1,4 +1,4 @@
-import { Discover } from "@/features/discover";
+import { Discover } from "@/features/events";
 
 const DiscoverPage = () => {
   return <Discover />;
