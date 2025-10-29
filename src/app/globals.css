@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --header-height: 3.75rem; /* Default height for all screens */
+  --header-height: 4rem; /* Default height for all screens */
 }
 
 html {
