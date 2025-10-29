@@ -1,2 +1,3 @@
-export { Dots } from "./Dots";
-export { HeroSection } from "./HeroSection";
+export * from "./Dots";
+export * from "./HeroSection";
+
